@@ -1,0 +1,69 @@
+2025-11-11 21:05:12,053 P27575 INFO FuxiCTR version: 2.3.9
+2025-11-11 21:05:12,054 P27575 INFO Params: {
+    "batch_size": "128",
+    "data_format": "csv",
+    "data_root": "../data/",
+    "dataset_id": "Frappe",
+    "debug_mode": "False",
+    "early_stop_patience": "2",
+    "embedding_dim": "4",
+    "embedding_regularizer": "1e-08",
+    "epochs": "10",
+    "eval_steps": "None",
+    "feature_cols": "[{'name': ['user', 'item', 'daytime', 'weekday', 'isweekend', 'homework', 'cost', 'weather', 'country', 'city'], 'active': True, 'dtype': 'int', 'type': 'categorical'}]",
+    "feature_config": "None",
+    "feature_specs": "None",
+    "gnn_layers": "2",
+    "gpu": "0",
+    "group_id": "None",
+    "label_col": "{'name': 'label', 'dtype': 'int'}",
+    "learning_rate": "0.001",
+    "loss": "binary_crossentropy",
+    "metrics": "['logloss', 'AUC']",
+    "min_categr_count": "1",
+    "model": "GNNPreProcessor",
+    "model_id": "GNNPreProcessor",
+    "model_root": "./checkpoints/",
+    "monitor": "AUC",
+    "monitor_mode": "max",
+    "net_regularizer": "0",
+    "num_workers": "3",
+    "optimizer": "adam",
+    "patience": "10",
+    "pickle_feature_encoder": "True",
+    "reuse_graph_layer": "False",
+    "save_best_only": "True",
+    "seed": "2019",
+    "shuffle": "True",
+    "task": "binary_classification",
+    "test_data": "../data/test.csv",
+    "train_data": "../data/train.csv",
+    "use_features": "None",
+    "use_gru": "True",
+    "use_residual": "True",
+    "valid_data": "../data/valid.csv",
+    "verbose": "1"
+}
+2025-11-11 21:05:12,055 P27575 INFO Set up feature processor...
+2025-11-11 21:05:12,055 P27575 WARNING Skip rebuilding ../data/Frappe/feature_map.json. Please delete it manually if rebuilding is required.
+2025-11-11 21:05:12,055 P27575 INFO Load feature_map from json: ../data/Frappe/feature_map.json
+2025-11-11 21:05:12,055 P27575 INFO Set column index...
+2025-11-11 21:05:12,056 P27575 INFO Feature specs: {
+    "city": "{'source': '', 'type': 'categorical', 'padding_idx': 0, 'vocab_size': 235}",
+    "cost": "{'source': '', 'type': 'categorical', 'padding_idx': 0, 'vocab_size': 4}",
+    "country": "{'source': '', 'type': 'categorical', 'padding_idx': 0, 'vocab_size': 82}",
+    "daytime": "{'source': '', 'type': 'categorical', 'padding_idx': 0, 'vocab_size': 9}",
+    "homework": "{'source': '', 'type': 'categorical', 'padding_idx': 0, 'vocab_size': 5}",
+    "isweekend": "{'source': '', 'type': 'categorical', 'padding_idx': 0, 'vocab_size': 4}",
+    "item": "{'source': '', 'type': 'categorical', 'padding_idx': 0, 'vocab_size': 4084}",
+    "user": "{'source': '', 'type': 'categorical', 'padding_idx': 0, 'vocab_size': 956}",
+    "weather": "{'source': '', 'type': 'categorical', 'padding_idx': 0, 'vocab_size': 11}",
+    "weekday": "{'source': '', 'type': 'categorical', 'padding_idx': 0, 'vocab_size': 9}"
+}
+2025-11-11 21:05:13,022 P27575 INFO Total number of parameters: 22776.
+2025-11-11 21:05:13,022 P27575 INFO Loading datasets...
+2025-11-11 21:05:13,098 P27575 INFO Train samples: total/202027, blocks/1
+2025-11-11 21:05:13,115 P27575 INFO Validation samples: total/57722, blocks/1
+2025-11-11 21:05:13,115 P27575 INFO Loading train and validation data done.
+2025-11-11 21:05:13,115 P27575 INFO Start training: 1579 batches/epoch
+2025-11-11 21:05:13,115 P27575 INFO ************ Epoch=1 start ************

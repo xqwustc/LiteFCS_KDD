@@ -1,0 +1,2 @@
+ 20251111-204913,[command] python run_expid.py --expid GNNPreProcessor --gpu 0,[exp_id] GNNPreProcessor,[dataset_id] Frappe,[train] N.A.,[val] logloss: 0.259024 - AUC: 0.958419,[test] logloss: 0.263946 - AUC: 0.957336
+ 20251111-210110,[command] python run_expid.py --expid GNNPreProcessor --gpu 0,[exp_id] GNNPreProcessor,[dataset_id] Frappe,[train] N.A.,[val] logloss: 0.259024 - AUC: 0.958419,[test] logloss: 0.263946 - AUC: 0.957336

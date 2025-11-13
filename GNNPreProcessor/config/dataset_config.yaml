@@ -1,0 +1,12 @@
+### GNNLRP CSV dataset
+Frappe:
+    data_root: ../data/
+    data_format: csv
+    train_data: ../data/train.csv
+    valid_data: ../data/valid.csv
+    test_data: ../data/test.csv
+    min_categr_count: 1
+    feature_cols:
+        [{name: ["user","item","daytime","weekday","isweekend","homework","cost","weather","country","city"], 
+                 active: True, dtype: int, type: categorical}]
+    label_col: {name: label, dtype: int}
